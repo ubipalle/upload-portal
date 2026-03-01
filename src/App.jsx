@@ -204,9 +204,7 @@ function extractProjectCode(pathname) {
 function Header() {
   return (
     <div style={baseStyles.header}>
-      <span style={baseStyles.logo}>
-        <span style={baseStyles.logoAccent}>Ubiq</span>isense
-      </span>
+      <img src="/logo.svg" alt="Ubiqisense" style={{ height: 24 }} />
     </div>
   );
 }
