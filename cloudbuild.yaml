@@ -3,6 +3,7 @@ steps:
     args:
       - 'build'
       - '--build-arg=VITE_API_URL=${_VITE_API_URL}'
+      - '--build-arg=VITE_GOOGLE_MAPS_API_KEY=${_VITE_GOOGLE_MAPS_API_KEY}'
       - '-t'
       - 'gcr.io/$PROJECT_ID/upload-portal'
       - '.'
